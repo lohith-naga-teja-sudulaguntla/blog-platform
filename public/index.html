@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>My Blog Platform</h1>
+
+
+    <!-- Create Post -->
+
+    <section class="create-post">
+
+        <h2>Create New Post</h2>
+
+        <input id="title" placeholder="Blog Title">
+
+        <textarea id="content" placeholder="Write your blog..."></textarea>
+
+        <input id="author" placeholder="Author Name">
+
+        <button onclick="createPost()">
+            Publish Post
+        </button>
+
+    </section>
+
+
+
+    <!-- Blog Posts -->
+
+    <section>
+
+        <h2>All Blogs</h2>
+
+        <div id="posts"></div>
+
+    </section>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

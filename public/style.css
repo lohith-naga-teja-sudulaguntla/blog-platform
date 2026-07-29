@@ -1,0 +1,113 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background:#f4f6f8;
+
+    margin:40px;
+
+}
+
+
+h1 {
+
+    text-align:center;
+
+    color:#333;
+
+}
+
+
+section {
+
+    margin-bottom:30px;
+
+}
+
+
+.create-post,
+.post {
+
+    background:white;
+
+    padding:20px;
+
+    margin:20px auto;
+
+    border-radius:10px;
+
+    max-width:700px;
+
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+
+}
+
+
+
+input,
+textarea {
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+
+
+textarea {
+
+    height:120px;
+
+}
+
+
+
+button {
+
+    background:#007bff;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 20px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+}
+
+
+button:hover {
+
+    background:#0056b3;
+
+}
+
+
+
+.post h3 {
+
+    color:#007bff;
+
+}
+
+
+
+.comment {
+
+    background:#eee;
+
+    padding:8px;
+
+    border-radius:5px;
+
+}
